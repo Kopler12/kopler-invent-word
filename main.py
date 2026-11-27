@@ -6,7 +6,13 @@ The entry is a single line of at most 140 characters, written to
 
 import os
 
-ENTRY = "Ghostwave \u2014 waving back at someone who was waving at the person behind you."
+WORD = "Ghostwave"
+DEFINITION = "waving back at someone who was waving at the person behind you."
+
+# The coinage: "ghost" (the wave was never meant for you) + "wave".
+# Two familiar parts, one compound a reader can say, spell and remember,
+# naming the half-second of misplaced friendliness everyone recognises.
+ENTRY = f"{WORD} \u2014 {DEFINITION}"
 
 OUTPUT_PATH = "/output/entry.txt"
 
